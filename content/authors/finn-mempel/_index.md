@@ -54,7 +54,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Researchers
+  - Alumni (incl. Guests)
 ---
 
 Finn is a postdoctoral researcher and data scientist in the [do Pasto ao Prato initiative](https://www.dopastoaoprato.com.br/), working on supply chain transparency and socio-environmental indicators for meat products in Brazil. He enjoys interdisciplinary research with a critical lens and has a background in environmental science and geography. Previously, his research has touched fields as diverse as economic geography, environmental communication and climate impact research. He has taught courses and seminars in political ecology and human geography.
