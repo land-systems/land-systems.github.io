@@ -19,7 +19,6 @@ publishDate: '2025-02-26T00:00:00Z'
 authors: 
   - erasmus-zuermgassen
   - andrea-garcia
-  - finn-mempel
   - thais-menezes
 tags: []
 
@@ -70,3 +69,7 @@ This project has received funding from Norway's International Climate and Forest
 zu Ermgassen, E.K.H.J., Garcia, A., Ribeiro, V., & Santos, D. & os cientistas cidadãos da iniciativa do Pasto ao Prato, Radiografia da pecuária do Cerrado (2025). do Pasto ao Prato. https://doi.org/10.48650/H7NE-D408
 
 ---
+
+### Alumni
+
+- [Finn Mempel](https://landsystems-lab.earth/author/finn-mempel/)
