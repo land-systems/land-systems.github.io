@@ -17,7 +17,6 @@ publishDate: '2017-01-01T00:00:00Z'
 
 authors: 
   - erasmus-zuermgassen
-  - damares-lopes
   - bruno-gonzalez
   - jacqueline-silva
 tags: []
@@ -68,3 +67,6 @@ Tereza da Silva et al. (2026, [Lancet Planet. Health](https://www.thelancet.com/
 In public procurement, an analysis of a decade of invoices from Brazil’s National School Feeding Program (Pereira et al., 2026, [Public Health Nutr.](https://www.cambridge.org/core/journals/public-health-nutrition/article/potential-for-mitigating-greenhouse-gas-emissions-through-sustainable-procurement-of-animalsource-foods-in-brazils-national-school-feeding-program/8233BAA3CA9D097F0E7EC61A80D9FBB3)) links animal-source food purchases to 58.1 MtCO₂e. Beef makes up 35% of the volume purchased but 78% of those emissions. Partly substituting beef with other animal proteins and adopting deforestation-free sourcing could together cut these emissions by more than half.
 
 ---
+### Alumni
+
+- [Damares Lopes](/author/damares-lopes/)
