@@ -4,6 +4,8 @@ date: 2026-10-15
 authors: 
   - damares-lopes
   - jacqueline-silva
+  - andrea-garcia
+  - erasmus-zuermgassen
 ---
 
 Two new papers from our group, both funded by the ERC DOMESTIC project, reveal the key role of Brazilian companies and consumers in tackling deforestation.
