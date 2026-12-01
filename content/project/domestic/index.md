@@ -3,7 +3,7 @@ title: DOMESTIC
 
 event: DOMESTIC
 
-summary: 'This is a project designed to integrate novel datasets, addressing the currrent data scarity in the study of domestic markets'
+summary: 'This is a project designed to integrate novel datasets, addressing the current data scarcity in the study of domestic markets'
 abstract: 
 
 # Talk start and end times.
@@ -69,4 +69,4 @@ In public procurement, an analysis of a decade of invoices from Brazil’s Natio
 ---
 ### Alumni
 
-- [Damares Lopes](/author/damares-lopes/)
+- [Damares Lopes](https://landsystems-lab.earth/author/damares-lopes-afonso/)
